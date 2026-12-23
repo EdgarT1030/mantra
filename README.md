@@ -18,8 +18,9 @@ Status: on the bench, not in the car yet.
 - ReSpeaker mic array
 - OBDLink EX
 - DAC
+- 27W USB-C power supply and micro-HDMI cable
 
-Still outstanding: the SSD kit (a 64 GB microSD boots everything, so nothing is
+Still outstanding: the SSD and M.2 HAT+, ordered, arrival unconfirmed (a 64 GB microSD boots everything, so nothing is
 blocked). Full inventory and status: see `docs/HARDWARE.md`.
 
 ## Repo map

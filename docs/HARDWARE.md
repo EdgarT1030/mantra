@@ -11,14 +11,16 @@ Single source of truth for part status. Update this file when anything changes.
 | ReSpeaker mic array | In hand |
 | OBDLink EX | In hand |
 | DAC | In hand |
+| 27W USB-C PD power supply | In hand (confirmed Nov 20, 2026) |
+| micro-HDMI to HDMI cable | In hand (confirmed Nov 20, 2026) |
 
 ## Outstanding / to re-verify
 
 | Part | Status (last checked) |
 |---|---|
-| SSD kit (official 256 GB kit, SC1675) | Out of stock at PiShop.us, Vilros, Adafruit (US), RobotShop (checked Oct 2026). Split path: Adafruit M.2 HAT+ ($17.40, product 5902) + third-party 2230 NVMe (tested-good: WD Green SN350, Kingston NV2, Samsung PM991). PiShop estimate for the kit was mid-November. |
+| SK hynix BC511 256 GB SSD + Adafruit M.2 HAT+ | Ordered Nov 16, 2026, in place of the official SSD kit. Arrival unconfirmed. Compatibility untested until it enumerates on the bench. |
 | Geekworm UPS | Shipping normally from China (Oct 2026 status) — re-verify on arrival. |
-| Boot media | 64 GB microSD boots everything. Nothing is blocked on the SSD kit. |
+| Boot media | 64 GB microSD boots everything. Nothing is blocked on the SSD. |
 
 ## Notes
 

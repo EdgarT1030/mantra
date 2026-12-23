@@ -2,6 +2,8 @@
 
 ## How to work in this repo
 
+- Claude Code is the only agent that writes here (see `CHARTER.md`, Lanes).
+  Every other agent is read-only and hands proposed text to Edgar.
 - Docs before code claims. If it is not written down here, it did not happen.
 - Every build phase ends with a bench test from `docs/TEST_PLAN.md`. A phase
   without a test log is not finished.

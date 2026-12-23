@@ -33,7 +33,9 @@ real systems with that understanding.
 ## Lanes
 
 - Strategy and direction: ChatGPT.
-- Building: Claude Code.
+- Building: Claude Code. **Claude Code is the only agent that makes changes**
+  to this repo, this charter included. Every other agent proposes text through
+  Edgar. (Edgar's decision, 2026-12-22.)
 - Execution routing and acceptance checks: Codex.
 - Calendar, admin, planning structure, research, and keeping the record
   straight: Muse.
